@@ -1,0 +1,283 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  max-width: 600px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 90%;
+  text-align: center;
+}
+
+input[type="text"] {
+  padding: 10px;
+  width: 70%;
+  margin-right: 10px;
+}
+
+/* Buttons inside the container */
+.container button {
+  position: static; 
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+}
+
+
+
+#auth-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #096afc;
+  color: white;
+  cursor: pointer;
+}
+
+.button button {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #505153;
+  color: white;
+  cursor: pointer;
+}
+
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  padding: 10px;
+  background: #2b542b;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 5px;
+}
+
+body.dark-theme{
+  background-color: black;
+}
+body.dark-theme .container {
+  background: #1e1e1e;
+  color: #f4f4f4;
+}
+
+.button {
+  margin: 10px;
+}
+
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f7f7f7;
+  margin: 0;
+}
+
+.login-container {
+  background: wheat;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+  width: 90%;              
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Heading */
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+}
+
+/* Inputs */
+.login-container input {
+  width: 80%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.3s;
+}
+
+.login-container input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Button */
+.login-container .login-btn {
+  position: static !important;  
+  display: block;
+  width:55%;
+  padding: 12px;
+  background: #2575fc;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin: 15px auto;
+}
+
+.login-container .login-btn:hover {
+  background: #1a5edb;
+}
+
+/* Sign up */
+.login-container p {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.login-container a {
+  color: #2575fc;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.signup-container {
+  background: wheat;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+  width: 90%;              
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Heading */
+.signup-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+}
+
+/* Inputs */
+.signup-container input {
+  width: 80%;
+  padding: 8px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.3s;
+}
+
+.signup-container input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Button */
+.signup-container .signup-btn {
+  position: static !important;  
+  display: block;
+  width:55%;
+  padding: 12px;
+  background: #2575fc;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin: 15px auto;
+}
+
+.signup-container .signup-btn:hover {
+  background: #1a5edb;
+}
+
+
+
+
+.forget {
+  background: wheat;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+  width: 90%;              
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Heading */
+.forget h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+}
+
+/* Inputs */
+.forget input {
+  width: 80%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.3s;
+}
+
+.forget input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Button */
+.forget .get-otp {
+  position: static !important;  
+  display: block;
+  width:55%;
+  padding: 12px;
+  background: #2575fc;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin: 15px auto;
+}
+
+.login-container .get-otp:hover {
+  background: #1a5edb;
+}
+
+
+.forget a {
+  color: #2575fc;
+  text-decoration: none;
+  font-weight: bold;
+}
+

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Do list_Sign UP</title>
+  <meta charset="UTF-8">
+  <meta name="author" content="SJ">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login_To_do_list">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="signup-container">
+    <h2>Sign Up</h2>
+
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="text" id="mail" placeholder="Enter your mail">
+    <input type="password" id="pass" placeholder="Enter your password">
+    <input type="password" name="confirm_password" placeholder="Confirm Password" required>
+
+    <!-- note: call signup(), not login() -->
+    <button class="signup-btn" onclick="signup()">Sign Up</button>
+  </div>
+
+  <!-- your signup logic -->
+  <script type="module">
+    import { auth } from "./signupconfig.js";
+    import {
+      createUserWithEmailAndPassword,
+      sendEmailVerification
+    } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+
+    // global so the button can access it
+    window.signup = function () {
+      const name = document.querySelector('input[name="name"]').value;
+      const email = document.getElementById("mail").value;
+      const password = document.getElementById("pass").value;
+      const confirmPassword = document.querySelector('input[name="confirm_password"]').value;
+
+      if (password !== confirmPassword) {
+        alert("Passwords do not match!");
+        return;
+      }
+
+      createUserWithEmailAndPassword(auth, email, password)
+        .then((userCredential) => {
+          const user = userCredential.user;
+          sendEmailVerification(user)
+            .then(() => {
+              alert("Verification email sent! Please check your inbox before logging in.");
+              window.location.href = "login.html";
+            });
+        })
+        .catch((error) => {
+          alert(error.message);
+        });
+    };
+  </script><script type="module">
+  import { auth } from "./firebaseConfig.js"; // fixed import
+  import { createUserWithEmailAndPassword, sendEmailVerification } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+
+  window.signup = function () {
+    const name = document.querySelector('input[name="name"]').value;
+    const email = document.getElementById("mail").value;
+    const password = document.getElementById("pass").value;
+    const confirmPassword = document.querySelector('input[name="confirm_password"]').value;
+
+    if (password !== confirmPassword) {
+      alert("Passwords do not match!");
+      return;
+    }
+
+    createUserWithEmailAndPassword(auth, email, password)
+      .then((userCredential) => {
+        const user = userCredential.user;
+        sendEmailVerification(user)
+          .then(() => {
+            alert("Verification email sent! Please check your inbox before logging in.");
+            window.location.href = "login.html";
+          });
+      })
+      .catch((error) => {
+        alert(error.message);
+      });
+  };
+</script>
+
+</body>
+</html>
